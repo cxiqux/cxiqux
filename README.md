@@ -2,7 +2,8 @@
 
 **`Desenvolvedor FullStack`**
 
-Me chamo Caique Cirilo Feitosa, tenho 26 anos e sou natural de São Paulo. Atualmente, estou cursando Tecnologia em Banco de Dados: Análise, Mineração e Engenharia de Dados no Mackenzie. Sou apaixonado por tecnologia e atuo no mercado desde 2019 passando pelas áreas de Infraestrutura em nuvem e desenvolvedor full stack.
+Profissional de TI com mais de 7 anos de experiência combinando desenvolvimento Full Stack e infraestrutura em nuvem. Atualmente desenvolvo barramentos antifraude para checkout de e-commerce e agentes de atendimento com IA via WhatsApp em C#/.NET, Java e Azure, além de front-ends em React: microsserviços e monólito em camadas, APIs e workers orientados a eventos (Service Bus e RabbitMQ), Azure OpenAI, bancos SQL e NoSQL, CI/CD no Azure DevOps e implantação em Kubernetes, Container Apps e App Service, com observabilidade em Application Insights e Grafana. Trago também Angular,
+Node.js, Python, Kafka e forte vivência em Microsoft 365, segurança de endpoints e migração para nuvem — visão completa do ciclo, da arquitetura ao ambiente de produção, tanto no desenvolvimento quanto na gestão de ambientes cloud corporativos.
 
 <p align="left">
     <a href="https://github.com/cxiqux?tab=repositories">
